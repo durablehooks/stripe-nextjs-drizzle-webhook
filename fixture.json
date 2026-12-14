@@ -1,0 +1,13 @@
+{
+  "id": "evt_example",
+  "object": "event",
+  "type": "invoice.paid",
+  "data": {
+    "object": {
+      "id": "in_example",
+      "object": "invoice",
+      "currency": "usd",
+      "amount_paid": 4200
+    }
+  }
+}
